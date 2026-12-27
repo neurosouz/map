@@ -1,5 +1,5 @@
 {
-  "html_sha256": "31c4654f79b811d14d947a1161f438e0077ca469e954fdb55da2f84888f71a2a",
+  "html_sha256": "93c3dfe66df961ffcb0699995a127161fd1ac738e4417320be90024c83ef1017",
   "schema": "neurosouz-site/1",
   "sources": {
     "neurosouz/.github": {
@@ -7,15 +7,15 @@
       "tree": "c9807b2d1dc73955900b7802d007d87b0a76929a"
     },
     "neurosouz/library": {
-      "sha": "ec5c8c2e7f882bf0bb16721fcd3ade0ca4e58588",
-      "tree": "dcbe02d59c429781dc60868224527f42e1725b42"
+      "sha": "37b2b573dacbd87fcd052a5ff9717e6a16d5655c",
+      "tree": "7497a1643e9247433a87853974dd9e9c2a9de009"
     },
     "neurosouz/market-research": {
       "sha": "639f5023513dd35a71f5e5bbf9625fdf00e0329b",
       "tree": "e5c7149e2417984991493a2c6f12c37d768eb01f"
     },
     "neurosouz/plugins": {
-      "sha": "6d172202583dc2fc1358727bcf8544de6ca6b5f4",
+      "sha": "a782bca280e8436f3ee73c7c351eb5b632850779",
       "tree": "3d359cdd8fde7365f8980b6ccbb0a445102f8282"
     }
   }
