@@ -47,7 +47,7 @@
   "library/CONTRIBUTING.md": {
    "id": "contribute",
    "parent": "library",
-   "short": "Как предложить правку",
+   "short": "Правила участия",
    "why": "Правила участия по ссылке из README."
   },
   "library/LICENSE.md": {
@@ -70,11 +70,10 @@
    ],
    "id": "observations",
    "parent": "beszel",
-   "short": "Наблюдения Beszel",
+   "short": "Данные упражнения",
    "why": "Пояснение к данным для опыта с пропавшими метриками."
   },
   "library/map/automation.md": {
-   "short": "Автоматизация",
    "role": "synthesis"
   },
   "library/map/freshness.md": {
@@ -86,82 +85,18 @@
   "library/map/index.md": {
    "id": "catalog",
    "parent": "library",
-   "short": "Оглавление OKF",
+   "short": "Оглавление",
    "title": "Оглавление OKF · Библиотека",
    "why": "Указатель всех страниц библиотечной карты в README."
   },
   "library/map/infra.md": {
    "role": "synthesis"
   },
-  "library/map/market-ema.md": {
-   "short": "Что считать отскоком BTC?"
-  },
-  "library/map/meatmap-history.md": {
-   "short": "История разработки Meat Map"
-  },
-  "library/map/open-source-cases.md": {
-   "short": "Два условия в одном тесте"
-  },
-  "library/map/open-source-community.md": {
-   "short": "Выбор сообщества"
-  },
-  "library/map/open-source-goose.md": {
-   "short": "Goose · Возврат к работе"
-  },
-  "library/map/open-source-history.md": {
-   "short": "Как искали полезный вклад"
-  },
-  "library/map/open-source-inference.md": {
-   "short": "Как теряется история"
-  },
-  "library/map/open-source-kagent.md": {
-   "short": "kagent · Тайм-аут"
-  },
-  "library/map/open-source-ledger.md": {
-   "short": "Что отправили и где ответили"
-  },
-  "library/map/open-source-method.md": {
-   "short": "Как передавать опыт"
-  },
-  "library/map/open-source-next.md": {
-   "short": "Продолжить проверку Tern"
-  },
-  "library/map/open-source-retries.md": {
-   "short": "AMEP · Судьба правки"
-  },
-  "library/map/open-source-sdk.md": {
-   "short": "Два SDK · Обрыв потока"
-  },
-  "library/map/open-source-selection.md": {
-   "short": "Как выбирали задачи"
-  },
-  "library/map/open-source-skills.md": {
-   "short": "Tachyon · Исправление"
-  },
-  "library/map/open-source-stencil.md": {
-   "short": "Stencil · Tern и omp"
-  },
-  "library/map/open-source-tasks.md": {
-   "short": "AMEP · Два запуска задачи"
-  },
-  "library/map/open-source-terminal.md": {
-   "short": "omp · Рамка поиска"
-  },
-  "library/map/open-source-vercel.md": {
-   "short": "Vercel · 37 тестов"
-  },
-  "library/map/open-source-voice.md": {
-   "short": "Голос и интонация"
-  },
-  "library/map/open-source-worktrees.md": {
-   "short": "Деревья Git и панели агентов"
-  },
   "library/map/open-source.md": {
    "role": "synthesis"
   },
   "library/map/research.md": {
-   "role": "synthesis",
-   "short": "Исследования с агентом"
+   "role": "synthesis"
   },
   "library/map/result.md": {
    "files": [
@@ -179,13 +114,10 @@
     "lab/index.html"
    ]
   },
-  "library/map/video-3d.md": {
-   "short": "3D-видео с ИИ"
-  },
   "market-research/LICENSE.md": {
    "id": "terms-market",
    "parent": "market-research",
-   "short": "Условия исследования",
+   "short": "Лицензия исследования",
    "title": "Условия использования · market-research"
   },
   "market-research/README.md": {
@@ -208,7 +140,7 @@
   "market-research/wiki/index.md": {
    "id": "market-index",
    "parent": "market-research",
-   "short": "Wiki · Движение цены",
+   "short": "Движение цены",
    "title": "Как ведёт себя цена · Оглавление Wiki"
   },
   "plugins/CONTRIBUTING.md": {
@@ -219,7 +151,7 @@
    ],
    "id": "plugin-rules",
    "parent": "plugins",
-   "short": "Как изменить плагин"
+   "short": "Правила изменения плагина"
   },
   "plugins/LICENSE.md": {
    "files": [
@@ -246,27 +178,27 @@
    "id": "plugins",
    "parent": "org",
    "role": "synthesis",
-   "short": "Плагин · plugins",
+   "short": "Плагин для агента",
    "title": "Навыки для агента · plugins",
    "why": "Открытый репозиторий организации neurosouz. Его входная страница — plugins/README.md."
   },
   "plugins/plugins/neurosouz/README.md": {
    "id": "plugin-start",
    "parent": "plugins",
-   "short": "Два навыка агента",
+   "short": "Навыки агента",
    "title": "Первый запуск · neurosouz",
    "why": "Памятка внутри пакета плагина описывает оба навыка."
   },
   "plugins/plugins/neurosouz/skills/neurosouz-contribute/SKILL.md": {
    "id": "author",
    "parent": "plugin-start",
-   "short": "Автор · Подготовить вклад",
+   "short": "Подготовка вклада",
    "title": "Автор · Подготовка вклада в Нейросоюз"
   },
   "plugins/plugins/neurosouz/skills/neurosouz-proof/SKILL.md": {
    "id": "proof",
    "parent": "plugin-start",
-   "short": "Рецензент · Проверить вклад",
+   "short": "Проверка вклада",
    "title": "Рецензент · Проверка вклада в Нейросоюз"
   },
   "library/map/unattended.md": {
@@ -288,6 +220,9 @@
    "role": "synthesis"
   },
   "library/map/open-source-handoff.md": {
+   "role": "synthesis"
+  },
+  "library/map/machine-load.md": {
    "role": "synthesis"
   }
  },
@@ -408,8 +343,8 @@
      "members": [
       "start",
       "unattended",
-      "machine-decisions",
       "infra",
+      "machine-load",
       "freshness",
       "trial",
       "result",
