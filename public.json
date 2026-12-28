@@ -1,0 +1,457 @@
+{
+ "first": [
+  "org",
+  "start",
+  "unattended",
+  "memory",
+  "coordination",
+  "research",
+  "data",
+  "automation",
+  "library",
+  "market-research",
+  "plugins",
+  "catalog",
+  "contribute",
+  "request",
+  "terms-library",
+  "terms-market",
+  "market-index",
+  "ema",
+  "plugin-start",
+  "author",
+  "proof",
+  "plugin-rules",
+  "terms-plugin",
+  "open-source",
+  "open-source-lost-answer",
+  "open-source-model-input",
+  "open-source-conditions",
+  "open-source-handoff"
+ ],
+ "format": 1,
+ "id": "neurosouz-root",
+ "pages": {
+  "github/profile/README.md": {
+   "id": "org",
+   "short": "Нейросоюз",
+   "title": "Нейросоюз · Профиль организации"
+  },
+  "library/.github/pull_request_template.md": {
+   "id": "request",
+   "parent": "contribute",
+   "short": "Шаблон PR",
+   "title": "Шаблон первого PR",
+   "why": "В последнем шаге первого PR используется этот шаблон."
+  },
+  "library/CONTRIBUTING.md": {
+   "id": "contribute",
+   "parent": "library",
+   "short": "Как предложить правку",
+   "why": "Правила участия по ссылке из README."
+  },
+  "library/LICENSE.md": {
+   "id": "terms-library",
+   "parent": "library",
+   "short": "Лицензия библиотеки",
+   "title": "Условия использования · library"
+  },
+  "library/README.md": {
+   "id": "library",
+   "parent": "start",
+   "role": "synthesis",
+   "short": "О библиотеке",
+   "title": "Библиотека практик · library",
+   "why": "README библиотеки. Отсюда открываются правила участия, шаблон PR, лицензия и оглавление."
+  },
+  "library/lab/beszel/README.md": {
+   "files": [
+    "lab/beszel/observations.csv"
+   ],
+   "id": "observations",
+   "parent": "beszel",
+   "short": "Наблюдения Beszel",
+   "why": "Пояснение к данным для опыта с пропавшими метриками."
+  },
+  "library/map/automation.md": {
+   "short": "Автоматизация",
+   "role": "synthesis"
+  },
+  "library/map/freshness.md": {
+   "files": [
+    "lab/LICENSE",
+    "lab/freshness.mjs"
+   ]
+  },
+  "library/map/index.md": {
+   "id": "catalog",
+   "parent": "library",
+   "short": "Оглавление OKF",
+   "title": "Оглавление OKF · Библиотека",
+   "why": "Указатель всех страниц библиотечной карты в README."
+  },
+  "library/map/infra.md": {
+   "role": "synthesis"
+  },
+  "library/map/market-ema.md": {
+   "short": "Что считать отскоком BTC?"
+  },
+  "library/map/meatmap-history.md": {
+   "short": "История разработки Meat Map"
+  },
+  "library/map/open-source-cases.md": {
+   "short": "Два условия в одном тесте"
+  },
+  "library/map/open-source-community.md": {
+   "short": "Выбор сообщества"
+  },
+  "library/map/open-source-goose.md": {
+   "short": "Goose · Возврат к работе"
+  },
+  "library/map/open-source-history.md": {
+   "short": "Как искали полезный вклад"
+  },
+  "library/map/open-source-inference.md": {
+   "short": "Как теряется история"
+  },
+  "library/map/open-source-kagent.md": {
+   "short": "kagent · Тайм-аут"
+  },
+  "library/map/open-source-ledger.md": {
+   "short": "Что отправили и где ответили"
+  },
+  "library/map/open-source-method.md": {
+   "short": "Как передавать опыт"
+  },
+  "library/map/open-source-next.md": {
+   "short": "Продолжить проверку Tern"
+  },
+  "library/map/open-source-retries.md": {
+   "short": "AMEP · Судьба правки"
+  },
+  "library/map/open-source-sdk.md": {
+   "short": "Два SDK · Обрыв потока"
+  },
+  "library/map/open-source-selection.md": {
+   "short": "Как выбирали задачи"
+  },
+  "library/map/open-source-skills.md": {
+   "short": "Tachyon · Исправление"
+  },
+  "library/map/open-source-stencil.md": {
+   "short": "Stencil · Tern и omp"
+  },
+  "library/map/open-source-tasks.md": {
+   "short": "AMEP · Два запуска задачи"
+  },
+  "library/map/open-source-terminal.md": {
+   "short": "omp · Рамка поиска"
+  },
+  "library/map/open-source-vercel.md": {
+   "short": "Vercel · 37 тестов"
+  },
+  "library/map/open-source-voice.md": {
+   "short": "Голос и интонация"
+  },
+  "library/map/open-source-worktrees.md": {
+   "short": "Деревья Git и панели агентов"
+  },
+  "library/map/open-source.md": {
+   "role": "synthesis"
+  },
+  "library/map/research.md": {
+   "role": "synthesis",
+   "short": "Исследования с агентом"
+  },
+  "library/map/result.md": {
+   "files": [
+    "lab/freshness.test.mjs"
+   ]
+  },
+  "library/map/start.md": {
+   "parent": "org",
+   "short": "Библиотека",
+   "why": "Карта задач библиотеки neurosouz/library.",
+   "role": "synthesis"
+  },
+  "library/map/trial.md": {
+   "files": [
+    "lab/index.html"
+   ]
+  },
+  "library/map/video-3d.md": {
+   "short": "3D-видео с ИИ"
+  },
+  "market-research/LICENSE.md": {
+   "id": "terms-market",
+   "parent": "market-research",
+   "short": "Условия исследования",
+   "title": "Условия использования · market-research"
+  },
+  "market-research/README.md": {
+   "id": "market-research",
+   "parent": "org",
+   "role": "synthesis",
+   "title": "Исследования рынков · market-research",
+   "why": "Открытый репозиторий организации neurosouz. Его входная страница — market-research/README.md."
+  },
+  "market-research/wiki/EMA.md": {
+   "files": [
+    "wiki/repeat.py"
+   ],
+   "id": "ema",
+   "parent": "market-index",
+   "role": "report",
+   "short": "Отскок BTC от EMA",
+   "why": "Из оглавления Wiki ведёт переход к статье с методикой и результатом."
+  },
+  "market-research/wiki/index.md": {
+   "id": "market-index",
+   "parent": "market-research",
+   "short": "Wiki · Движение цены",
+   "title": "Как ведёт себя цена · Оглавление Wiki"
+  },
+  "plugins/CONTRIBUTING.md": {
+   "files": [
+    "tests/install.test.mjs",
+    "tests/map.test.mjs",
+    "tests/package.test.mjs"
+   ],
+   "id": "plugin-rules",
+   "parent": "plugins",
+   "short": "Как изменить плагин"
+  },
+  "plugins/LICENSE.md": {
+   "files": [
+    "LICENSE"
+   ],
+   "id": "terms-plugin",
+   "parent": "plugins",
+   "short": "Лицензия плагина",
+   "title": "Условия использования · plugins"
+  },
+  "plugins/README.md": {
+   "files": [
+    ".agents/plugins/marketplace.json",
+    ".claude-plugin/marketplace.json",
+    ".gitignore",
+    "install.json",
+    "package-lock.json",
+    "package.json",
+    "plugins/neurosouz/.claude-plugin/plugin.json",
+    "plugins/neurosouz/plugin.json",
+    "server.ts",
+    "tsconfig.json"
+   ],
+   "id": "plugins",
+   "parent": "org",
+   "role": "synthesis",
+   "short": "Плагин · plugins",
+   "title": "Навыки для агента · plugins",
+   "why": "Открытый репозиторий организации neurosouz. Его входная страница — plugins/README.md."
+  },
+  "plugins/plugins/neurosouz/README.md": {
+   "id": "plugin-start",
+   "parent": "plugins",
+   "short": "Два навыка агента",
+   "title": "Первый запуск · neurosouz",
+   "why": "Памятка внутри пакета плагина описывает оба навыка."
+  },
+  "plugins/plugins/neurosouz/skills/neurosouz-contribute/SKILL.md": {
+   "id": "author",
+   "parent": "plugin-start",
+   "short": "Автор · Подготовить вклад",
+   "title": "Автор · Подготовка вклада в Нейросоюз"
+  },
+  "plugins/plugins/neurosouz/skills/neurosouz-proof/SKILL.md": {
+   "id": "proof",
+   "parent": "plugin-start",
+   "short": "Рецензент · Проверить вклад",
+   "title": "Рецензент · Проверка вклада в Нейросоюз"
+  },
+  "library/map/unattended.md": {
+   "role": "synthesis"
+  },
+  "library/map/memory.md": {
+   "role": "synthesis"
+  },
+  "library/map/coordination.md": {
+   "role": "synthesis"
+  },
+  "library/map/open-source-lost-answer.md": {
+   "role": "synthesis"
+  },
+  "library/map/open-source-model-input.md": {
+   "role": "synthesis"
+  },
+  "library/map/open-source-conditions.md": {
+   "role": "synthesis"
+  },
+  "library/map/open-source-handoff.md": {
+   "role": "synthesis"
+  }
+ },
+ "parent_reason": "В карте библиотеки x-nsz-parent указывает на {parent}.md.",
+ "references": [
+  {
+   "from": "market-ema",
+   "to": "market-index",
+   "url": "https://github.com/neurosouz/market-research/blob/639f5023513dd35a71f5e5bbf9625fdf00e0329b/wiki/index.md",
+   "why": "Вопрос из library ссылается на оглавление исследования в market-research на коммите 639f502351."
+  },
+  {
+   "from": "contribute",
+   "to": "author",
+   "url": "https://github.com/neurosouz/plugins/blob/main/plugins/neurosouz/skills/neurosouz-contribute/SKILL.md",
+   "why": "Правила библиотеки связывают проверку перед отправкой с инструкцией для агента. Оригинал навыка хранится в plugins."
+  },
+  {
+   "from": "contribute",
+   "to": "proof",
+   "url": "https://github.com/neurosouz/plugins/blob/main/plugins/neurosouz/skills/neurosouz-proof/SKILL.md",
+   "why": "Правила библиотеки связывают проверку перед отправкой с инструкцией для агента. Оригинал навыка хранится в plugins."
+  }
+ ],
+ "sources": [
+  {
+   "commit": "37b2b573dacbd87fcd052a5ff9717e6a16d5655c",
+   "github": "neurosouz/library",
+   "name": "library",
+   "prefix": "",
+   "tree": "7497a1643e9247433a87853974dd9e9c2a9de009",
+   "whole": true
+  },
+  {
+   "commit": "047a1d45e1050781df1189785d967f3cd7048b44",
+   "github": "neurosouz/.github",
+   "name": "github",
+   "prefix": "",
+   "tree": "c9807b2d1dc73955900b7802d007d87b0a76929a",
+   "whole": true
+  },
+  {
+   "commit": "6d172202583dc2fc1358727bcf8544de6ca6b5f4",
+   "github": "neurosouz/plugins",
+   "name": "plugins",
+   "prefix": "",
+   "tree": "3d359cdd8fde7365f8980b6ccbb0a445102f8282",
+   "whole": true
+  },
+  {
+   "commit": "639f5023513dd35a71f5e5bbf9625fdf00e0329b",
+   "github": "neurosouz/market-research",
+   "name": "market-research",
+   "prefix": "",
+   "tree": "e5c7149e2417984991493a2c6f12c37d768eb01f",
+   "whole": true
+  }
+ ],
+ "title": "Нейросоюз · Репозитории и материалы",
+ "views": {
+  "main": {
+   "groups": "auto",
+   "initial": "org",
+   "paths": [
+    {
+     "id": "repositories",
+     "members": [
+      "org",
+      "start",
+      "market-research",
+      "plugins"
+     ],
+     "tag": "Все репозитории",
+     "title": "Где находятся материалы Нейросоюза?"
+    },
+    {
+     "id": "open",
+     "members": [
+      "start",
+      "research",
+      "open-source",
+      "open-source-handoff",
+      "open-source-next",
+      "open-source-stencil"
+     ],
+     "tag": "Open source",
+     "title": "Как продолжить проверку Tern?"
+    },
+    {
+     "id": "btc",
+     "members": [
+      "start",
+      "research",
+      "market-ema",
+      "market-index",
+      "ema",
+      "market-research"
+     ],
+     "tag": "Исследование BTC",
+     "title": "От вопроса об отскоке BTC до расчёта"
+    },
+    {
+     "id": "first",
+     "members": [
+      "library",
+      "contribute",
+      "request",
+      "plugins",
+      "plugin-start",
+      "author",
+      "proof"
+     ],
+     "tag": "Первый PR",
+     "title": "Как подготовить первый PR с агентом?"
+    },
+    {
+     "id": "clock",
+     "members": [
+      "start",
+      "unattended",
+      "machine-decisions",
+      "infra",
+      "freshness",
+      "trial",
+      "result",
+      "repeat"
+     ],
+     "tag": "Мониторинг",
+     "title": "Можно ли доверять свежему отчёту?"
+    },
+    {
+     "id": "ossall",
+     "members": [
+      "open-source",
+      "open-source-lost-answer",
+      "open-source-sdk",
+      "open-source-tasks",
+      "open-source-retries",
+      "open-source-kagent",
+      "open-source-model-input",
+      "open-source-inference",
+      "open-source-vercel",
+      "open-source-goose",
+      "open-source-voice",
+      "open-source-conditions",
+      "open-source-skills",
+      "open-source-terminal",
+      "open-source-stencil",
+      "open-source-worktrees",
+      "open-source-test",
+      "open-source-cases",
+      "open-source-handoff",
+      "open-source-selection",
+      "open-source-community",
+      "open-source-method",
+      "open-source-ledger",
+      "open-source-next",
+      "open-source-history"
+     ],
+     "tag": "Все разборы",
+     "title": "Все разборы и решения по open source"
+    }
+   ],
+   "title": "Нейросоюз · Все репозитории"
+  }
+ }
+}

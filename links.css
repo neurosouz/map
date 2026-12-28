@@ -1,0 +1,29 @@
+.mmDocuments[data-dock] button.ns-link { display:inline-flex; flex:0 0 36px; width:36px; height:36px; align-items:center; justify-content:center; padding:0; color:var(--ink); margin:0 1px; border-radius:9px; }
+.mmDocuments[data-dock] button.ns-link:focus-visible {outline:2px solid var(--accent-mm);outline-offset:-2px}
+.mmDocuments[data-dock] button.ns-link:hover {background:var(--selected);color:var(--accent-mm)}
+.mmDocuments[data-dock] .questionBar .ns-link {order:4;flex-basis:32px}
+.mmDocuments[data-dock] .sheetBar .ns-link {height:42px;width:42px;flex-basis:42px;}
+.mmDocuments[data-dock] .sheetBar .sheetGrip {width:52px}
+@media (max-width:380px) {
+  .mmDocuments[data-dock] .sheetBar .sheetGrip {width:36px;left:46%}
+  .mmDocuments[data-dock] .sheetBar button.ns-link {width:35px;flex-basis:35px}
+  .mmDocuments[data-dock] .questionBar[data-path-active] .questionStatus { position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%); }
+}
+.ns-notice,.ns-copy { color:var(--defaultInk);background:var(--defaultBg);border:1px solid var(--defaultBorder);box-shadow:0 6px 26px #0002;border-radius:14px;font:15px/1.45 var(--mm-font); }
+.ns-notice { position:fixed;z-index:90;inset:auto 0 calc(21px + env(safe-area-inset-bottom,0px));width:max-content;max-width:calc(100% - 54px);margin:auto;text-align:center;padding:11px 16px; }
+.ns-toast { pointer-events:none; }
+.ns-notice:empty { display:none; }
+.ns-copy { padding:14px 20px 19px;width:calc(100% - 80px);max-width:385px; }
+.ns-copy::backdrop {background:#0b141f50;}
+.ns-copy header {display:flex;align-items:center;justify-content:space-between;font-size:17px;}
+.ns-copy button {background:none;border:0;color:inherit;cursor:pointer;font:24px/1 system-ui;min-width:40px;min-height:40px;}
+.ns-copy input {box-sizing:border-box;font:16px/1.4 var(--mm-font);width:100%;margin-bottom:14px;padding:8px 10px;border:1px solid var(--defaultBorder);border-radius:8px;background:var(--defaultBg);color:inherit;}
+.ns-copy p { margin:6px 0 14px; }
+.ns-copy a,.ns-notice a {color:var(--mm-accent);}
+/* Кнопка добавлена после кнопок читалки, поэтому место задаёт порядок. */
+.mmDocuments[data-dock] .articleHead .ns-link { order:1; }
+.mmDocuments[data-dock] .articleHead .closeArticle { order:2; }
+.mmDocuments[data-dock] .sheetBar .ns-link { order:1; }
+.mmDocuments[data-dock] .sheetBar .ns-link + *, .mmDocuments[data-dock] .sheetBar [aria-label="Close article"] { order:2; }
+.mmDocuments[data-dock] .questionBar [data-path-clear] { order:5; }
+.mmDocuments[data-dock] .ns-link[hidden] { display:none; }

@@ -1,0 +1,90 @@
+<script>
+/* События карты Нейросоюза. В GoatCounter уходят только категории и публичные ID. */
+(() => {
+  'use strict';
+  const site = 'https://meatmap.neurosouz.com';
+  if (location.origin !== site || !['/', '/index.html'].includes(location.pathname)) return;
+  let page;
+  try {
+    page = new URL(window.top.location.href);
+    if (page.origin !== site) return;
+  } catch { return; }
+  const params = page.searchParams;
+  const source = params.get('v') === '42' ? '42' :
+    (['42', 'chat', 'blog'].includes(params.get('src')) ? params.get('src') : 'other');
+  const disabled = params.get('stats') === 'off' || navigator.globalPrivacyControl === true ||
+    navigator.doNotTrack === '1' || window.doNotTrack === '1';
+  const frame = JSON.parse(document.getElementById('graph-data').textContent).frames.at(-1);
+  const articles = new Set(frame.nodes.map(n => n.id));
+  const branches = new Set(frame.views.flatMap(v => v.groups.map(g => g.id)));
+  const paths = new Set(frame.paths.map(p => p.id));
+  const sent = new Set();
+  const valid = id => /^[a-z0-9][a-z0-9-]{0,80}$/.test(id);
+  const active = () => !disabled && !document.prerendering && document.visibilityState === 'visible';
+  const send = key => {
+    if (!active() || sent.has(key)) return;
+    sent.add(key);
+    const url = new URL('https://neurosouz.goatcounter.com/count');
+    url.searchParams.set('p', key === 'visit' ? '/map/' + source : 'nsz/' + source + '/' + key);
+    if (key !== 'visit') url.searchParams.set('e','1');
+    try {
+      fetch(url, {mode:'no-cors', credentials:'omit', cache:'no-store', referrerPolicy:'no-referrer',
+                  keepalive:true}).catch(() => {});
+    } catch { /* Карта продолжает работать, если статистика недоступна. */ }
+  };
+  const q = sel => document.querySelector(sel);
+  function observe() {
+    const menu = q('.docMenu');
+    if (menu && !menu.querySelector('[data-stats-note]')) {
+      const note = document.createElement('p');
+      note.dataset.statsNote = '';
+      note.style.cssText = 'font:13px/1.45 system-ui;white-space:normal;margin:9px 0 0';
+      note.lang = 'ru';
+      note.textContent = disabled ? 'Статистика отключена.' :
+        'GoatCounter считает визиты, открытия материалов и переходы на GitHub. Для оценки визитов сервис обрабатывает IP и сведения о браузере. ';
+      if (!disabled) {
+        const a = document.createElement('a');
+        a.href = 'https://www.goatcounter.com/help/privacy';
+        a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = 'Подробнее';
+        a.style.color = 'inherit'; note.append(a);
+        const off = document.createElement('a');
+        off.href = page.pathname + '?stats=off' + page.hash;
+        off.target = '_top'; off.rel = 'noreferrer'; off.style.color = 'inherit';
+        off.textContent = 'Открыть без статистики'; note.append(' · ',off);
+      }
+      menu.append(note);
+    }
+    if (!active() || !q('.mmDocuments')) return;
+    send('visit');
+    const article = q('.articleSheet[data-sheet="full"] article[data-selected], #mm-right[data-open] article[data-selected]')?.dataset.selected;
+    if (article && valid(article) && articles.has(article)) {
+      send('read'); send('article/' + article);
+    }
+    const group = q('[data-crumb][aria-current]')?.dataset.crumb?.replace(/^group:/,'');
+    if (group && valid(group) && branches.has(group)) send('branch/' + group);
+    const path = q('.questionBar[data-path-active]')?.dataset.pathActive;
+    if (path && valid(path) && paths.has(path)) send('path/' + path);
+  }
+  function follow(e) {
+    if (!e.isTrusted || (e.type === 'auxclick' && e.button !== 1)) return;
+    const link = e.target.closest?.('a[href]');
+    if (!link) return;
+    const to = new URL(link.href, location.href);
+    if (to.origin === 'https://github.com') send('github');
+  }
+  document.addEventListener('click',follow,true);
+  document.addEventListener('auxclick',follow,true);
+  let queued = false;
+  function refresh() {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(() => { queued = false; observe(); });
+    }
+  }
+  new MutationObserver(refresh).observe(document.body,{subtree:true,childList:true,attributes:true,
+    attributeFilter:['data-sheet','data-open','data-selected','data-crumb','aria-current','data-path-active']});
+  document.addEventListener('visibilitychange',refresh);
+  document.addEventListener('prerenderingchange',refresh);
+  refresh();
+})();
+</script>
